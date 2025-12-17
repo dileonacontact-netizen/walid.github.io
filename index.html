@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Authentification</title>
+  <style>
+    body {
+      background-color: #f8f8f8;
+      font-family: "Times New Roman", serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    .box {
+      display: inline-block;
+      border: 2px solid #007BFF;
+      padding: 40px 60px;
+    }
+    h1 {
+      color: #007BFF;
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+    input[type="text"],
+    input[type="password"] {
+      display: block;
+      margin: 10px auto;
+      padding: 5px;
+      width: 200px;
+      border: 1px solid #000;
+    }
+    input[type="reset"],
+    input[type="submit"] {
+      margin: 10px 5px;
+      padding: 5px 15px;
+      border: 1px solid #000;
+      background-color: #e6e6e6;
+      cursor: pointer;
+    }
+    input[type="reset"]:hover,
+    input[type="submit"]:hover {
+      background-color: #d4d4d4;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Authentification</h1>
+    <form>
+      <input type="text" placeholder="Username">
+      <input type="password" placeholder="Password"><br>
+      <input type="reset" value="Réinitialiser">
+      <input type="submit" value="Valider">
+    </form>
+  </div>
+</body>
+</html>
